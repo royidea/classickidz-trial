@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Take Back Their Attention — Classic Kidz Live 1-to-1 Classical Music Lessons</title>
+<meta name="description" content="The algorithm is raising your child. Fight back: live one-to-one classical music lessons for ages 6–14. Summer offer £30 instead of £50, money-back promise.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,600;1,9..144,700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#0e0307;         /* cold problem world */
+    --night-2:#180410;
+    --burgundy-deep:#22060f; /* warm solution world */
+    --burgundy:#3b0d1e;
+    --burgundy-mid:#54142b;
+    --gold:#d9ab52;
+    --gold-bright:#f0c775;
+    --gold-deep:#b98a33;
+    --cream:#f7ecd9;
+    --cream-dim:#d9c9ae;
+    --cold-text:#b7a8b0;
+    --ink:#2a0916;
+    --radius:18px;
+    --shadow-gold:0 8px 28px rgba(217,171,82,.25);
+    --font-display:"Fraunces","Palatino Linotype",Georgia,serif;
+    --font-body:"Figtree","Segoe UI",-apple-system,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--font-body);background:var(--night);color:var(--cream);line-height:1.65;overflow-x:hidden}
+  .wrap{max-width:620px;margin:0 auto;padding:0 22px}
+  @media(min-width:960px){.wrap{max-width:720px}}
+
+  .grain{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.55;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");}
+
+  .ribbon{background:linear-gradient(90deg,var(--gold-deep),var(--gold-bright),var(--gold-deep));color:var(--ink);text-align:center;font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;padding:9px 14px;position:relative;z-index:3}
+
+  /* ============ ACT I : the cold open ============ */
+  .act1{background:radial-gradient(130% 100% at 50% 0%,var(--night-2) 0%,var(--night) 70%);position:relative}
+  header.hero{padding:54px 0 46px;text-align:center}
+  .brand{font-family:var(--font-display);font-weight:600;font-style:italic;color:var(--gold);font-size:1rem;letter-spacing:.04em;margin-bottom:30px}
+  .hero .kicker-line{font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--cold-text);margin-bottom:18px;animation:rise .7s .05s both}
+  .hero h1{font-family:var(--font-display);font-weight:900;font-size:clamp(2.4rem,9vw,4rem);line-height:1.06;letter-spacing:-.015em;animation:rise .7s .15s both}
+  .hero h1 em{font-style:italic;font-weight:700;color:var(--gold-bright)}
+  .hero .sub{margin:22px auto 0;max-width:36ch;color:var(--cold-text);font-size:1.08rem;animation:rise .7s .3s both}
+  .hero .sub strong{color:var(--cream)}
+  .cta{display:inline-block;margin:30px auto 0;background:linear-gradient(180deg,var(--gold-bright),var(--gold));color:var(--ink);text-decoration:none;text-align:center;font-weight:800;font-size:1.08rem;border-radius:999px;padding:16px 34px;box-shadow:var(--shadow-gold);transition:transform .18s,box-shadow .18s;animation:rise .7s .45s both}
+  .cta:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(217,171,82,.4)}
+  .cta span{margin-left:8px}
+  .hero .offer-chip{margin-top:16px;font-size:.85rem;color:var(--cold-text);animation:rise .7s .55s both}
+  .hero .offer-chip b{color:var(--gold-bright)}
+  .hero .offer-chip s{opacity:.6}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+  /* the mirror — three vignettes */
+  section{padding:56px 0;position:relative}
+  .mirror .lead-in{font-family:var(--font-display);font-style:italic;font-size:1.35rem;color:var(--cream);text-align:center;max-width:24ch;margin:0 auto 38px;line-height:1.4}
+  .vignette{border-left:2px solid rgba(217,171,82,.4);padding:4px 0 4px 22px;margin-bottom:30px}
+  .vignette h3{font-family:var(--font-display);font-weight:700;font-size:1.35rem;margin-bottom:8px;color:var(--cream)}
+  .vignette p{color:var(--cold-text);font-size:1rem;max-width:52ch}
+  .vignette p b{color:var(--cream);font-weight:600}
+  .mirror .closer{font-family:var(--font-display);font-style:italic;font-size:1.5rem;line-height:1.35;text-align:center;color:var(--gold-bright);max-width:26ch;margin:44px auto 0}
+
+  /* not your fault */
+  .fault{background:linear-gradient(180deg,transparent,rgba(59,13,30,.5),transparent)}
+  .fault .big{font-family:var(--font-display);font-weight:900;font-size:clamp(1.9rem,6.5vw,2.8rem);line-height:1.15;text-align:center;margin-bottom:22px}
+  .fault .big em{font-style:italic;color:var(--gold-bright)}
+  .fault p{color:var(--cold-text);max-width:52ch;margin:0 auto 18px;text-align:center;font-size:1.02rem}
+  .fault p strong{color:var(--cream)}
+
+  /* ============ ACT II : the turn (warm world begins) ============ */
+  .act2{background:
+    radial-gradient(120% 80% at 50% 0%,var(--burgundy-mid) 0%,var(--burgundy) 45%,var(--burgundy-deep) 100%);
+    border-top:1px solid rgba(217,171,82,.3)}
+  .turn{text-align:center;padding-top:64px}
+  .turn .flourish{font-family:var(--font-display);font-style:italic;color:var(--gold);font-size:1.6rem;margin-bottom:14px}
+  .turn h2{font-family:var(--font-display);font-weight:900;font-size:clamp(2rem,7vw,3rem);line-height:1.1;margin-bottom:20px}
+  .turn h2 em{font-style:italic;font-weight:700;color:var(--gold-bright)}
+  .turn p{color:var(--cream-dim);max-width:50ch;margin:0 auto 16px;font-size:1.03rem;text-align:left}
+  .turn p strong{color:var(--cream)}
+  .dropcap::first-letter{font-family:var(--font-display);font-weight:900;font-size:3.2em;float:left;line-height:.82;padding-right:10px;color:var(--gold-bright)}
+
+  .kicker{font-size:.75rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);text-align:center;margin-bottom:10px}
+  h2.sec{font-family:var(--font-display);font-weight:700;text-align:center;font-size:clamp(1.6rem,5.5vw,2.2rem);line-height:1.2;margin-bottom:30px}
+  h2.sec em{font-style:italic;color:var(--gold-bright)}
+
+  /* two worlds table */
+  .worlds{border:1px solid rgba(217,171,82,.3);border-radius:var(--radius);overflow:hidden}
+  .worlds .head{display:grid;grid-template-columns:1fr 1fr;background:rgba(217,171,82,.12)}
+  .worlds .head div{padding:14px 12px;text-align:center;font-family:var(--font-display);font-weight:700;font-size:1.05rem}
+  .worlds .head .feed{color:var(--cold-text);font-style:italic}
+  .worlds .head .lesson{color:var(--gold-bright)}
+  .worlds .row{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(217,171,82,.14)}
+  .worlds .row div{padding:13px 14px;font-size:.88rem}
+  .worlds .row .feed{color:var(--cold-text);background:rgba(14,3,7,.35)}
+  .worlds .row .lesson{color:var(--cream)}
+
+  /* mechanism */
+  .mech{display:grid;gap:14px}
+  .mech-card{background:rgba(247,236,217,.05);border:1px solid rgba(217,171,82,.22);border-radius:var(--radius);padding:22px 20px}
+  .mech-card .num{font-family:var(--font-display);font-style:italic;font-weight:600;color:var(--gold);font-size:1.9rem;line-height:1;margin-bottom:8px}
+  .mech-card h3{font-size:1.08rem;font-weight:700;margin-bottom:6px}
+  .mech-card p{font-size:.95rem;color:var(--cream-dim)}
+  .mech-card p b{color:var(--cream)}
+
+  /* future pacing */
+  .future{background:linear-gradient(180deg,transparent,rgba(84,20,43,.4),transparent)}
+  .future .scene{font-family:var(--font-display);font-style:italic;font-size:clamp(1.25rem,4.5vw,1.6rem);line-height:1.45;color:var(--cream);text-align:center;max-width:34ch;margin:0 auto 26px}
+  .future .scene b{color:var(--gold-bright);font-weight:700}
+  .future .plain{text-align:center;color:var(--cream-dim);max-width:46ch;margin:0 auto;font-size:1rem}
+
+  /* ticket / offer stack */
+  .ticket{margin:34px auto 0;width:min(360px,92%);background:linear-gradient(160deg,var(--gold-bright) 0%,var(--gold) 55%,var(--gold-deep) 100%);color:var(--ink);border-radius:14px;padding:22px 26px 20px;box-shadow:var(--shadow-gold);position:relative}
+  .ticket::before,.ticket::after{content:"";position:absolute;top:120px;width:22px;height:22px;border-radius:50%;background:var(--burgundy-deep);transform:translateY(-50%)}
+  .ticket::before{left:-11px}.ticket::after{right:-11px}
+  .ticket .label{font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;text-align:center}
+  .ticket .prices{display:flex;align-items:baseline;justify-content:center;gap:14px;margin-top:4px}
+  .ticket .was{font-size:1.5rem;font-weight:600;text-decoration:line-through;text-decoration-thickness:3px;opacity:.55}
+  .ticket .now{font-family:var(--font-display);font-size:3.2rem;font-weight:700;line-height:1}
+  .ticket .divider{border-top:2px dashed rgba(42,9,22,.35);margin:14px 0 12px}
+  .ticket ul{list-style:none}
+  .ticket li{font-size:.88rem;font-weight:600;padding:4px 0;display:flex;gap:8px;align-items:flex-start}
+  .ticket li::before{content:"✓";font-weight:800}
+  .anchor-line{text-align:center;color:var(--cream-dim);font-size:.95rem;max-width:40ch;margin:26px auto 0;font-style:italic;font-family:var(--font-display)}
+
+  /* promise */
+  .promise{border:2px solid var(--gold);border-radius:var(--radius);padding:30px 26px;text-align:center;background:radial-gradient(90% 120% at 50% 0%,rgba(217,171,82,.14),transparent 60%),rgba(247,236,217,.04)}
+  .promise .seal{width:58px;height:58px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(160deg,var(--gold-bright),var(--gold-deep));display:flex;align-items:center;justify-content:center;font-size:1.6rem;color:var(--ink);box-shadow:var(--shadow-gold)}
+  .promise h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,5vw,2rem);line-height:1.2;margin-bottom:12px}
+  .promise h2 em{font-style:italic;color:var(--gold-bright)}
+  .promise p{max-width:46ch;margin:0 auto;color:var(--cream-dim);font-size:.98rem}
+  .promise p strong{color:var(--cream)}
+
+  /* faq */
+  details{border:1px solid rgba(217,171,82,.22);border-radius:14px;margin-bottom:10px;background:rgba(247,236,217,.04)}
+  details[open]{background:rgba(247,236,217,.07)}
+  summary{cursor:pointer;list-style:none;padding:16px 18px;font-weight:700;font-size:.98rem;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-family:var(--font-display);font-size:1.4rem;color:var(--gold);transition:transform .25s;flex-shrink:0}
+  details[open] summary::after{transform:rotate(45deg)}
+  details .a{padding:0 18px 16px;font-size:.92rem;color:var(--cream-dim)}
+
+  /* identity close */
+  .close-section{text-align:center;padding-bottom:140px}
+  .close-section .final-word{font-family:var(--font-display);font-size:clamp(1.5rem,5.5vw,2.1rem);font-weight:700;line-height:1.3;max-width:26ch;margin:0 auto 10px}
+  .close-section .final-word em{font-style:italic;color:var(--gold-bright)}
+  .close-section p{color:var(--cream-dim);max-width:44ch;margin:0 auto}
+
+  /* sticky bar */
+  .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(14,3,7,.92);backdrop-filter:blur(12px);border-top:1px solid rgba(217,171,82,.35);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .35s ease}
+  .sticky-cta.show{transform:none}
+  .sticky-cta .price .was{text-decoration:line-through;opacity:.55;font-size:.85rem;margin-right:6px}
+  .sticky-cta .price .now{font-family:var(--font-display);font-weight:700;font-size:1.3rem;color:var(--gold-bright)}
+  .sticky-cta .price .per{font-size:.72rem;color:var(--cream-dim);display:block;margin-top:-3px}
+  .sticky-cta a{background:linear-gradient(180deg,var(--gold-bright),var(--gold));color:var(--ink);text-decoration:none;font-weight:800;border-radius:999px;padding:12px 22px;font-size:.95rem;white-space:nowrap}
+
+  footer{text-align:center;padding:26px 22px 40px;font-size:.78rem;color:rgba(217,201,174,.5)}
+  footer a{color:rgba(217,201,174,.75)}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="ribbon">Summer Offer · £30 Instead of £50 · Money-Back Promise</div>
+
+<!-- ============ ACT I — the cold world ============ -->
+<div class="act1">
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand">Classic Kidz</div>
+      <p class="kicker-line">For parents of children aged 6–14</p>
+      <h1>The algorithm is raising <em>your child.</em></h1>
+      <p class="sub">Every scroll teaches them what to love. Every autoplay decides what they hear next. <strong>Here's how to take 25 minutes back.</strong></p>
+      <a class="cta" href="https://www.classickidz.com/_paylink/AZ9AqnpD">Take Back Their Attention<span>→</span></a>
+      <p class="offer-chip">Live 1-to-1 trial lesson · <s>£50</s> <b>£30</b> · love it or it's free</p>
+    </div>
+  </header>
+
+  <section class="mirror">
+    <div class="wrap">
+      <p class="lead-in">You've already noticed. That's why you stopped on this page.</p>
+
+      <div class="vignette reveal">
+        <h3>The trance</h3>
+        <p>You call their name once. Twice. The eyes don't move. The thumb keeps flicking — <b>up, up, up</b> — through videos they won't remember watching an hour from now.</p>
+      </div>
+
+      <div class="vignette reveal">
+        <h3>The soundtrack</h3>
+        <p>Listen to what's actually playing through those headphones. Ninety-second songs engineered to be forgotten. Lyrics about sex, money and violence — words that would make you <b>switch off the film</b> if they came from a screen you could see.</p>
+      </div>
+
+      <div class="vignette reveal">
+        <h3>The fidget</h3>
+        <p>A child who once sat through whole bedtime stories now can't get through dinner without reaching for a screen. Homework takes hours because focus arrives in <b>fifteen-second pieces</b> — the exact length of a clip.</p>
+      </div>
+
+      <p class="closer reveal">And beneath it all, the quiet fear: what is this doing to them?</p>
+    </div>
+  </section>
+
+  <section class="fault">
+    <div class="wrap">
+      <p class="big reveal">It is not your fault.<br><em>And it is not a fair fight.</em></p>
+      <p class="reveal">On one side of that screen sits your child. On the other sit thousands of engineers, designers and data scientists — some of the best-paid minds in the world — whose entire job is to keep your child watching <strong>one more video</strong>.</p>
+      <p class="reveal">You were never meant to win that fight with willpower and screen-time limits alone. Taking the phone away starts a war. <strong>What you need is something stronger to put in its place.</strong></p>
+    </div>
+  </section>
+</div>
+
+<!-- ============ ACT II — the warm world ============ -->
+<div class="act2">
+  <section class="turn">
+    <div class="wrap">
+      <div class="flourish">♪</div>
+      <h2>There is an antidote.<br><em>It's 300 years old.</em></h2>
+      <p class="dropcap">Before anyone measured "watch time", composers wrote music designed to hold human attention for forty minutes straight — and reward it. Storms and battles. Grief and triumph. Whole stories told without a single word. Music so strong it has outlived empires, and still fills concert halls three centuries on.</p>
+      <p><strong>Your child doesn't need less noise. They need better music</strong> — and one person to walk them into it.</p>
+      <p>That's what Classic Kidz does: a live, one-to-one, 25-minute lesson on Zoom, where a real teacher guides your child through the greatest music ever written. No instrument. No practice. No pressure. Just deep, guided listening — the exact opposite of the feed.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="kicker">Two kinds of listening</p>
+      <h2 class="sec">The feed <em>vs.</em> the lesson</h2>
+      <div class="worlds reveal">
+        <div class="head"><div class="feed">The Feed</div><div class="lesson">The Lesson</div></div>
+        <div class="row"><div class="feed">90-second clips, forgotten in an hour</div><div class="lesson">One masterpiece, remembered for life</div></div>
+        <div class="row"><div class="feed">Chosen by an algorithm</div><div class="lesson">Guided by a live teacher</div></div>
+        <div class="row"><div class="feed">Designed to be skipped</div><div class="lesson">Written to be listened to</div></div>
+        <div class="row"><div class="feed">Feeds on their attention</div><div class="lesson">Trains it, like a muscle</div></div>
+        <div class="row"><div class="feed">Louder, faster, emptier</div><div class="lesson">Deeper, slower, richer</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="kicker">Why it works</p>
+      <h2 class="sec">Not another app.<br><em>A person.</em></h2>
+      <div class="mech">
+        <div class="mech-card reveal"><div class="num">1.</div><h3>Attention is a muscle</h3><p>The feed shreds it; guided listening rebuilds it. Following a symphony's story for even ten minutes is <b>strength training for focus</b> — and it transfers to homework, reading, and dinner-table conversation.</p></div>
+        <div class="mech-card reveal"><div class="num">2.</div><h3>A live human can't be skipped</h3><p>This is not a video to swipe away. A real teacher looks your child in the eye and asks: <b>what did you hear? what did it make you feel?</b> Children rise to real attention — it's the rarest thing in their week.</p></div>
+        <div class="mech-card reveal"><div class="num">3.</div><h3>Beauty crowds out rubbish</h3><p>Taste is trainable. A child who has felt a Beethoven storm knows the difference between music and noise — <b>you never have to say a word against their playlist</b>. They'll hear it themselves.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="future">
+    <div class="wrap">
+      <p class="kicker">A few lessons from now</p>
+      <p class="scene reveal">You're driving. From the back seat: <b>"Mum, can you put on the storm one? The Beethoven one?"</b></p>
+      <p class="plain reveal">That moment is the whole product. A child who asks for Beethoven still loves their pop songs — but something bigger has moved in, and there's less room for the rubbish. That's not a fantasy. That is simply what happens when someone finally shows them the real thing.</p>
+    </div>
+  </section>
+
+  <section id="offer">
+    <div class="wrap">
+      <p class="kicker">The summer offer</p>
+      <h2 class="sec">One ticket. <em>25 minutes of wonder.</em></h2>
+      <div class="ticket reveal">
+        <div class="label">Summer Offer</div>
+        <div class="prices"><span class="was">£50</span><span class="now">£30</span></div>
+        <div class="divider"></div>
+        <ul>
+          <li>Live 25-minute lesson, one-to-one on Zoom</li>
+          <li>A real teacher, matched to your child (ages 6–14)</li>
+          <li>Scheduled around your family, days or weekends</li>
+          <li>No instrument, no experience needed</li>
+          <li>Love it or it's free — full refund promise</li>
+        </ul>
+      </div>
+      <p class="anchor-line">£30 — less than the streaming subscriptions currently programming their taste.</p>
+      <div style="text-align:center"><a class="cta" href="https://www.classickidz.com/_paylink/AZ9AqnpD">Book the Trial Lesson<span>→</span></a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="promise reveal">
+        <div class="seal">♪</div>
+        <p class="kicker">Our promise</p>
+        <h2>Love the first lesson,<br><em>or it's free</em></h2>
+        <p>If the trial isn't everything you hoped, tell us within 48 hours and we refund your <strong>£30 in full</strong>. No forms, no fuss, no hard feelings. The risk is entirely ours — <strong>the feed doesn't offer refunds on your child's time.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <p class="kicker">Questions</p>
+      <h2 class="sec">Everything parents <em>ask us</em></h2>
+      <details><summary>Isn't classical music a bit… boring for children?</summary><div class="a">Only the way it's usually presented. Played cold, it can be. But guided — "this is the part where the storm breaks" — it becomes an adventure story in sound. Revealing that is exactly what the teacher is for. Most children are astonished the music was there all along.</div></details>
+      <details><summary>Does my child need an instrument or any musical background?</summary><div class="a">No. These are listening lessons. Your child explores great music through stories, questions and guided listening. Curiosity is the only requirement.</div></details>
+      <details><summary>What do we need for the lesson?</summary><div class="a">A laptop, tablet or phone with Zoom, a quiet spot, and headphones or speakers. We email the Zoom link ahead of the lesson.</div></details>
+      <details><summary>Who teaches the lesson?</summary><div class="a">A friendly, experienced music teacher who works one-to-one with your child, live — not a recording, not an app. You're welcome to sit in on the first lesson.</div></details>
+      <details><summary>What if my child is shy?</summary><div class="a">One-to-one is the gentlest format there is: no classmates watching, no performing, and the lesson moves entirely at your child's pace. Our teachers meet shy children every week.</div></details>
+      <details><summary>When does the lesson happen? Can we pick the time?</summary><div class="a">Yes. After you book, we email you the same day and find a time that fits your family — weekdays or weekends.</div></details>
+      <details><summary>How does the refund promise work?</summary><div class="a">If you're not happy after the trial, reply to any of our emails within 48 hours of the lesson and we refund the full £30. No questions, no forms.</div></details>
+    </div>
+  </section>
+
+  <section class="close-section" id="book">
+    <div class="wrap">
+      <p class="kicker">The choice</p>
+      <p class="final-word reveal">Tonight, the feed will play on.<br><em>Unless you put something better in its place.</em></p>
+      <p class="reveal" style="margin-bottom:6px">Some parents will read this page, nod quietly, and scroll on. The algorithm is counting on it.</p>
+      <p class="reveal"><strong style="color:var(--cream)">Be the other kind.</strong> One lesson. £30. Fully refunded if it isn't wonderful.</p>
+      <a class="cta" href="https://www.classickidz.com/_paylink/AZ9AqnpD" id="checkout-cta">Book a Trial Lesson · £30<span>→</span></a>
+      <p style="margin-top:14px;font-size:.82rem;color:var(--cream-dim)">Secure checkout · Scheduled around you · Love it or it's free · Ages 6–14</p>
+    </div>
+  </section>
+</div>
+
+<footer>
+  Classic Kidz · Live one-to-one classical music lessons for children<br>
+  <a href="https://www.classickidz.com/privacy-policy">Privacy Policy</a> · <a href="https://www.classickidz.com/terms-and-conditions">Terms</a>
+</footer>
+
+<div class="sticky-cta" id="stickyCta">
+  <div class="price"><span class="was">£50</span><span class="now">£30</span><span class="per">trial lesson · love it or it's free</span></div>
+  <a href="https://www.classickidz.com/_paylink/AZ9AqnpD">Book a Trial →</a>
+</div>
+
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  const sticky=document.getElementById('stickyCta');
+  const hero=document.querySelector('.hero');
+  const book=document.getElementById('book');
+  const onScroll=()=>{
+    const past=window.scrollY>hero.offsetHeight*.9;
+    const nearBook=book.getBoundingClientRect().top<window.innerHeight;
+    sticky.classList.toggle('show',past&&!nearBook);
+  };
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+</script>
+</body>
+</html>
