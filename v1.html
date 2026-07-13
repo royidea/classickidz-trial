@@ -386,6 +386,15 @@ fbq('track', 'PageView');
   document.querySelectorAll('a[href*="_paylink"]').forEach(a=>{
     a.addEventListener('click',()=>{if(window.fbq)fbq('track','InitiateCheckout',{value:30.00,currency:'GBP'});});
   });
+  // Pixel: scroll depth (25/50/75/100) to find where readers stop
+  const sdFired={};
+  window.addEventListener('scroll',()=>{
+    const h=document.documentElement;
+    const pct=(h.scrollTop+window.innerHeight)/h.scrollHeight*100;
+    [25,50,75,100].forEach(m=>{
+      if(pct>=m&&!sdFired[m]){sdFired[m]=1;if(window.fbq)fbq('trackCustom','ScrollDepth'+m);}
+    });
+  },{passive:true});
 </script>
 </body>
 </html>
